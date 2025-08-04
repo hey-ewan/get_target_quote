@@ -1,0 +1,17 @@
+[package]
+name = "host"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+dcap-ql = "0.4.1"
+sgx-isa = { version = "0.4.1", features = ["sgxstd", "serde"] }
+anyhow = "1.0.98"
+enclave-runner = "0.7.1"
+sgxs-loaders = "0.4"
+serde_json = "1.0.142"
+warp = "0.3.7"
+tokio = "1.47.1"
+bytemuck = "1.23.1"
+base64 = "0.22.1"
+serde = "1.0.219"
